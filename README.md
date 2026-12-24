@@ -1,0 +1,65 @@
+<p align="center"><img src="pictures/logo.svg" width="96" alt="Pebble logo"></p>
+
+<h1 align="center">Pebble</h1>
+
+<p align="center">A small tab at the top of your Windows screen. Point at it and it opens into your music, clipboard, apps, study plan and more.</p>
+
+<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 4.9 MB · test version</p>
+
+<p align="center"><img src="pictures/home.png" width="640" alt="Pebble open at the top of the screen: a night sky with a full moon, a large clock, the next lesson, volume, music and quick switches"></p>
+
+The sky on Home follows your real time, weather and moon. It snows there when it snows outside.
+
+<img src="pictures/home-snow.png" width="560" alt="The same Home page on a snowy day">
+
+## What it does
+
+**Music.** Shows what is playing in most music apps and browsers, with the cover and, when they can be found, the words of the song.
+
+<img src="pictures/music.png" width="560" alt="The Media tab with a round cover and large song words">
+
+**Clipboard.** Keeps the last things you copied as cards: text, links, pictures, even colours. Click one to copy it again, or pin it.
+
+<img src="pictures/clipboard.png" width="560" alt="The Clipboard tab with cards for text, a link and a colour">
+
+**Study.** Counts down to your next exam, tells you what homework is late, and starts a 25 minute focus timer.
+
+<img src="pictures/study.png" width="560" alt="The Study page: 12 days until a physics exam">
+
+**Coding agents.** If you use Claude Code, Pebble shows what it is doing and lets you allow or deny its requests.
+
+<img src="pictures/agents.png" width="560" alt="A request from Claude Code with large Deny and Allow buttons">
+
+There is also an app launcher, a shelf for files, voice typing, video wallpapers, a full-screen clock, and a shortcut (Alt+Shift+L) that fixes text typed in the wrong keyboard layout between English and Russian.
+
+## Make it yours
+
+Pebble Studio holds every setting. Choose from ten themes, including one that takes its colours from your wallpaper, and put Pebble at the top, bottom, left or right of the screen. Turn off the parts you don't need.
+
+<img src="pictures/studio.png" width="720" alt="Pebble Studio with the island in the middle and lines leading to its settings">
+
+## Install
+
+1. Download `Pebble_0.1.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
+3. Open Pebble and point at the small tab at the top of your screen.
+
+On PCs with Smart App Control turned on, Windows may block Pebble completely. Please don't turn that protection off just for Pebble.
+
+To remove it, open **Windows Settings > Apps**. If you connected Claude Code, press Disconnect in Studio first.
+
+## What stays on your PC
+
+Your clipboard, notifications and voice recordings stay on your PC. There is no account and there are no ads. These parts use the internet: weather, song words, exchange rates, translation, a calendar you connect, and downloading the voice typing files.
+
+## This is a test version
+
+Pebble has only been tested on Windows 11, on very few PCs. Something broken or confusing? [Tell me in Issues](https://github.com/kryto412/Pebble/issues). Three answers help the most:
+
+- What did you try first?
+- What confused you?
+- Is it still on after three days?
+
+Pebble is free to use. Its source code is not public.
+
+The pictures show made-up sample data.
