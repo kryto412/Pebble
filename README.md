@@ -28,6 +28,8 @@ The sky on Home follows your real time, weather and moon. It snows there when it
 
 **Dock (Windows, off at first).** Your apps, music and clock on floating glass at the bottom, in place of the Windows taskbar. It slides away when a window needs the room and comes back when you rest the cursor at the bottom edge. It is new and can still have bugs; you can switch it on in Studio.
 
+If your taskbar is missing after you ended Pebble in Task Manager with the dock on, start Pebble again, or sign out of Windows and back in.
+
 <img src="pictures/dock.png" width="720" alt="The dock: three glass pieces with a song, app icons and a clock">
 
 **Study.** Counts down to your next exam, tells you what homework is late, and starts a 25 minute focus timer.
