@@ -52,7 +52,10 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 1. Download `Pebble_0.2.2_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
-3. Open Pebble and point at the small tab at the top of your screen.
+3. Open Pebble from the Start menu. The first time, a short setup lets you choose a theme and your tabs. Turn on **Clipboard** there if you want it; it is not shown at first.
+4. Rest the cursor on the small tab at the top middle of your screen. Pebble opens, and closes again when you move away. Clicking the tab or pressing **Alt+Shift+K** opens it too.
+
+Does it open when you don't want it to? Right-click the Pebble icon near the Windows clock, choose **Open Studio**, then **Island > Mouse > Open the island**, and pick **Clicking** instead of **Moving the cursor**. The Studio picture above shows it set to Clicking.
 
 On PCs with Smart App Control turned on, Windows may block Pebble completely. Please don't turn that protection off just for Pebble.
 
@@ -79,11 +82,28 @@ Your clipboard, notifications and voice recordings stay on your PC. There is no 
 
 ## This is a test version
 
-Pebble has been tested on very few PCs, nearly all with Windows 11. Something broken or confusing? [Tell me in Issues](https://github.com/kryto412/Pebble/issues). Three answers help the most:
+Pebble has been tested on very few PCs, nearly all with Windows 11. If you have ten minutes, try the list below and tell me what happened.
 
-- What did you try first?
-- What confused you?
-- Is it still on after three days?
+### What to try
+
+- [ ] **Install.** Follow the steps above. Did Windows let you, and did the setup window open?
+- [ ] **Open.** Rest the cursor on the tab, then move away. Does it open and close when you expect? Try Alt+Shift+K too.
+- [ ] **Music.** Play a song in your music app or browser and open the **Media** tab. Are the name and cover right? Do pause and next work?
+- [ ] **Clipboard.** Turn on its tab in **Studio > Island > Tabs**. Copy some text, a link and a picture, then click an older card and paste it somewhere.
+- [ ] **Calendar.** In the **Calendar** tab, type `physics friday 15:00` and press Enter. Is it on the right day and time?
+- [ ] **Dock (Windows only).** Turn it on in **Studio > Dock > Show the dock**. Open an app from it, make a window full size, then rest the cursor at the bottom edge. Turn it off again: does your normal taskbar come back?
+
+### Report a problem
+
+[Open an issue](https://github.com/kryto412/Pebble/issues/new) (you need a free GitHub account) and write:
+
+- what you did, what you expected and what happened instead
+- your Pebble version, from **Studio > About**, and which Windows or Linux version you have
+- a screenshot, if it shows the problem
+
+**Studio > Logs** shows what Pebble noted down. Copy the lines from around that time if you can. Issues are public, so remove anything private from the lines and the picture first.
+
+No problems? These answers help too: What did you try first? What confused you? Is it still on after three days?
 
 Pebble is free to use. Its source code is not public.
 
