@@ -89,16 +89,14 @@ Pebble has been tested on very few PCs, nearly all with Windows 11. If you have 
 - [ ] **Music.** Play a song in your music app or browser and open the **Media** tab. Are the name and cover right? Do pause and next work?
 - [ ] **Clipboard.** Turn on its tab in **Studio > Island > Tabs**. Copy some text, a link and a picture, then click an older card and paste it somewhere.
 - [ ] **Calendar.** In the **Calendar** tab, type `physics friday 15:00` and press Enter. Is it on the right day and time?
-- [ ] **Dock.** Turn it on in **Studio > Dock > Show the dock**. Open an app from it, make a window full size, then rest the cursor at the bottom edge. Turn it off again: does your normal taskbar come back?
-
-If the taskbar stays missing, start Pebble again, or sign out of Windows and back in.
+- [ ] **Dock (Windows only).** Turn it on in **Studio > Dock > Show the dock**. Open an app from it, make a window full size, then rest the cursor at the bottom edge. Turn it off again: does your normal taskbar come back?
 
 ### Report a problem
 
 [Open an issue](https://github.com/kryto412/Pebble/issues/new) (you need a free GitHub account) and write:
 
 - what you did, what you expected and what happened instead
-- your Pebble version, from **Studio > About**, and your Windows version, from **Windows Settings > System > About**
+- your Pebble version, from **Studio > About**, and which Windows or Linux version you have
 - a screenshot, if it shows the problem
 
 **Studio > Logs** shows what Pebble noted down. Copy the lines from around that time if you can. Issues are public, so remove anything private from the lines and the picture first.
