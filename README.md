@@ -65,8 +65,8 @@ To remove it, open **Windows Settings > Apps**. Your normal taskbar comes back. 
 
 This is an early version with fewer parts than on Windows. It has the island with music, sound, clipboard, calendar, study plan, weather, timers, apps, batteries, Claude Code requests and Pebble Studio.
 
-1. Download `pebble-island_0.2.0_amd64.deb` from [Pebble 0.2.0 for Linux](https://github.com/kryto412/Pebble/releases/tag/v0.2.0-linux).
-2. Open it with your software installer, or type `sudo apt install ./pebble-island_0.2.0_amd64.deb` in the folder where it is.
+1. Download `pebble-island_0.2.2_amd64.deb` from [Pebble 0.2.2 for Linux](https://github.com/kryto412/Pebble/releases/tag/v0.2.2-linux).
+2. Open it with your software installer, or type `sudo apt install ./pebble-island_0.2.2_amd64.deb` in the folder where it is.
 3. Open **Pebble** from your apps and point at the small tab at the top of the screen.
 
 To remove it, type `sudo apt remove pebble-island`.
