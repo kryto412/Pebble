@@ -4,7 +4,7 @@
 
 <p align="center">A small tab at the top of your Windows screen. Point at it and it opens into your music, clipboard, apps, study plan and more.</p>
 
-<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 4.9 MB · test version</p>
+<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.3 MB · test version</p>
 
 <p align="center"><img src="pictures/home.png" width="640" alt="Pebble open at the top of the screen: a night sky with a full moon, a large clock, the next lesson, volume, music and quick switches"></p>
 
@@ -22,6 +22,14 @@ The sky on Home follows your real time, weather and moon. It snows there when it
 
 <img src="pictures/clipboard.png" width="560" alt="The Clipboard tab with cards for text, a link and a colour">
 
+**Calendar.** Type "physics friday 15:00" and it is planned. Month and week, repeating events, reminders before they start, and a Join button for online meetings. You can connect a Google, Outlook or Apple calendar with its private link.
+
+<img src="pictures/calendar.png" width="560" alt="The Calendar tab: a month with coloured dots and today's three events">
+
+**Dock (Windows, off at first).** Your apps, music and clock on floating glass at the bottom, in place of the Windows taskbar. It slides away when a window needs the room and comes back when you rest the cursor at the bottom edge. It is new and can still have bugs; you can switch it on in Studio.
+
+<img src="pictures/dock.png" width="720" alt="The dock: three glass pieces with a song, app icons and a clock">
+
 **Study.** Counts down to your next exam, tells you what homework is late, and starts a 25 minute focus timer.
 
 <img src="pictures/study.png" width="560" alt="The Study page: 12 days until a physics exam">
@@ -30,7 +38,7 @@ The sky on Home follows your real time, weather and moon. It snows there when it
 
 <img src="pictures/agents.png" width="560" alt="A request from Claude Code with large Deny and Allow buttons">
 
-There is also an app launcher, a shelf for files, voice typing, video wallpapers, a full-screen clock, and a shortcut (Alt+Shift+L) that fixes text typed in the wrong keyboard layout between English and Russian.
+There is also an app launcher, a shelf for files, desktop widgets, notifications on the island, a wheel of apps under your cursor, window layouts, voice typing, video wallpapers, a full-screen clock, and a shortcut (Alt+Shift+L) that fixes text typed in the wrong keyboard layout between English and Russian.
 
 ## Make it yours
 
@@ -40,13 +48,13 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 ## Install
 
-1. Download `Pebble_0.1.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+1. Download `Pebble_0.2.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
 3. Open Pebble and point at the small tab at the top of your screen.
 
 On PCs with Smart App Control turned on, Windows may block Pebble completely. Please don't turn that protection off just for Pebble.
 
-To remove it, open **Windows Settings > Apps**. If you connected Claude Code, press Disconnect in Studio first.
+To remove it, open **Windows Settings > Apps**. Your normal taskbar comes back. If you connected Claude Code, press Disconnect in Studio first.
 
 ## What stays on your PC
 
