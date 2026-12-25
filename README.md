@@ -4,7 +4,7 @@
 
 <p align="center">A small tab at the top of your Windows screen. Point at it and it opens into your music, clipboard, apps, study plan and more.</p>
 
-<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.3 MB · test version</p>
+<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.3 MB · test version<br><a href="#linux"><b>Early version for Linux</b></a> · Ubuntu 24.04, Mint 22, Debian 13 or newer</p>
 
 <p align="center"><img src="pictures/home.png" width="640" alt="Pebble open at the top of the screen: a night sky with a full moon, a large clock, the next lesson, volume, music and quick switches"></p>
 
@@ -56,13 +56,28 @@ On PCs with Smart App Control turned on, Windows may block Pebble completely. Pl
 
 To remove it, open **Windows Settings > Apps**. Your normal taskbar comes back. If you connected Claude Code, press Disconnect in Studio first.
 
+## Linux
+
+This is an early version with fewer parts than on Windows. It has the island with music, sound, clipboard, calendar, study plan, weather, timers, apps, batteries, Claude Code requests and Pebble Studio.
+
+1. Download `pebble-island_0.2.0_amd64.deb` from [Pebble 0.2.0 for Linux](https://github.com/kryto412/Pebble/releases/tag/v0.2.0-linux).
+2. Open it with your software installer, or type `sudo apt install ./pebble-island_0.2.0_amd64.deb` in the folder where it is.
+3. Open **Pebble** from your apps and point at the small tab at the top of the screen.
+
+To remove it, type `sudo apt remove pebble-island`.
+
+**Know this first:**
+- It was only tested on Ubuntu 26.04 with a virtual X11 screen. It should run on the other systems named above, but nobody has tried it on them or on a real Linux computer yet.
+- On Wayland, which many new systems use, apps can't choose where their windows stand, so the tab may appear in the wrong place. Signing in with an "Xorg" or "X11" session helps, if your system offers one.
+- Voice typing, screen tools, desktop widgets, the wheel, the dock, video wallpapers and notifications from other apps are not there.
+
 ## What stays on your PC
 
 Your clipboard, notifications and voice recordings stay on your PC. There is no account and there are no ads. These parts use the internet: weather, song words, exchange rates, translation, a calendar you connect, and downloading the voice typing files.
 
 ## This is a test version
 
-Pebble has only been tested on Windows 11, on very few PCs. Something broken or confusing? [Tell me in Issues](https://github.com/kryto412/Pebble/issues). Three answers help the most:
+Pebble has been tested on very few PCs, nearly all with Windows 11. Something broken or confusing? [Tell me in Issues](https://github.com/kryto412/Pebble/issues). Three answers help the most:
 
 - What did you try first?
 - What confused you?
