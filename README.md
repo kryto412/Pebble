@@ -28,6 +28,8 @@ The sky on Home follows your real time, weather and moon. It snows there when it
 
 **Dock (Windows, off at first).** Your apps, music and clock on floating glass at the bottom, in place of the Windows taskbar. It slides away when a window needs the room and comes back when you rest the cursor at the bottom edge. It is new and can still have bugs; you can switch it on in Studio.
 
+If your taskbar is missing after you ended Pebble in Task Manager with the dock on, start Pebble again, or sign out of Windows and back in.
+
 <img src="pictures/dock.png" width="720" alt="The dock: three glass pieces with a song, app icons and a clock">
 
 **Study.** Counts down to your next exam, tells you what homework is late, and starts a 25 minute focus timer.
@@ -48,7 +50,7 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 ## Install
 
-1. Download `Pebble_0.2.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+1. Download `Pebble_0.2.2_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
 3. Open Pebble from the Start menu. The first time, a short setup lets you choose a theme and your tabs. Turn on **Clipboard** there if you want it; it is not shown at first.
 4. Rest the cursor on the small tab at the top middle of your screen. Pebble opens, and closes again when you move away. Clicking the tab or pressing **Alt+Shift+K** opens it too.
