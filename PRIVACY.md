@@ -32,7 +32,7 @@ Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on t
 | **Installed apps and games, file names in your own folders, and browser bookmarks** | For the search window. | Not saved and not sent. Pinned apps are saved in the settings. |
 | **Mouse clicks and the Esc, Tab, Alt and Windows keys** | Only while the search window is open, so that it can close when you go elsewhere. | Not saved and not sent. |
 | **Open windows:** program names and positions | For the quick wheel, window layouts and profiles. | Layouts you save: program names and positions, without window titles. |
-| **Coding tools** (Claude Code, Codex, Gemini): status, folder name, conversation name and what a tool asks permission for | Only after you connect one. The use limits of Codex are read from its own files whenever Pebble shows them, also without connecting. | A random key for the connection. Status stays in memory. Pebble adds its entries to that tool's settings file and takes them out when you disconnect. |
+| **Coding tools** (Claude Code, Codex, Gemini): status, folder name, conversation name and what a tool asks permission for | Only after you connect one. The use limits of Codex are read from its own files whenever Pebble shows them, also without connecting. When you open the Agents page, Pebble also asks Claude Code (only after you connect it) and Google Antigravity (if it is installed) how much of your use limits is gone. | A random key for the connection. Status and use limits stay in memory. Pebble adds its entries to that tool's settings file and takes them out when you disconnect. |
 | **Battery, sound, network and Bluetooth devices** | For the status displays. | Not saved and not sent. |
 
 Pebble also writes a log of errors and events so that problems can be found. Log files older than 7 days are deleted when Pebble starts. Pebble does not write clipboard contents, notification texts or login codes to it. An error can name a file or app that did not open. The log stays on your PC.
@@ -55,6 +55,8 @@ Some actions open your browser or another app, which then follows its own rules:
 - **Google Translate:** after you confirm it, the text read from your screen is sent to translate.google.com as part of the address.
 - **Google Calendar:** when you copy one of your events there, its title, time, place, repetition and notes are part of the address.
 - **Links, sites and meeting links** that you click.
+
+To answer how much of your use limits is gone, **Claude Code** and **Google Antigravity** ask their makers, Anthropic and Google, with your own sign-in to them. Pebble does not see that sign-in and sends no message or other text of yours.
 
 If you use **KDE Connect**, Pebble gives it the files or text that you choose to send to your own phone. KDE Connect is a separate program.
 
