@@ -50,7 +50,7 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 ## Install
 
-1. Download `Pebble_0.2.3_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+1. Download `Pebble_0.2.4_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
 3. Open Pebble from the Start menu. The first time, a short setup lets you choose a theme and your tabs. Turn on **Clipboard** there if you want it; it is not shown at first.
 4. Rest the cursor on the small tab at the top middle of your screen. Pebble opens, and closes again when you move away. Clicking the tab or pressing **Alt+Shift+K** opens it too.
