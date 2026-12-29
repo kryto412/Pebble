@@ -32,7 +32,7 @@ If your taskbar is missing after you ended Pebble in Task Manager with the dock 
 
 <img src="pictures/dock.png" width="720" alt="The dock: three glass pieces with a song, app icons and a clock">
 
-**Study.** Counts down to your next exam, tells you what homework is late, and starts a 25 minute focus timer.
+**Study.** Press Alt+Shift+S and a focus round starts: notifications go quiet, and the island shows today's homework and your next exam. A guard brings you back when you open an app or site you listed. Mark homework on your screen, and Pebble fills in the task and its date. A small creature grows with every hour of focus, and you can set a goal for the week and share a picture of it. (The study round, guard, creature and weekly picture are on Windows only.)
 
 <img src="pictures/study.png" width="560" alt="The Study page: 12 days until a physics exam">
 
@@ -40,7 +40,7 @@ If your taskbar is missing after you ended Pebble in Task Manager with the dock 
 
 <img src="pictures/agents.png" width="560" alt="A request from Claude Code with large Deny and Allow buttons">
 
-There is also an app launcher, a shelf for files, desktop widgets, notifications on the island, a wheel of apps under your cursor, window layouts, voice typing, video wallpapers, a full-screen clock, and a shortcut (Alt+Shift+L) that fixes text typed in the wrong keyboard layout between English and Russian.
+There is also an app launcher, a shelf for files, desktop widgets, notifications on the island, a wheel of apps under your cursor, window layouts, voice typing in Uzbek, Russian and English, video wallpapers, a full-screen clock, and a shortcut (Alt+Shift+L) that fixes text typed in the wrong keyboard layout between English and Russian.
 
 ## Make it yours
 
@@ -50,7 +50,7 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 ## Install
 
-1. Download `Pebble_0.2.8_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+1. Download `Pebble_0.3.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
 3. Open Pebble from the Start menu. The first time, a short setup lets you choose a theme and your tabs. Turn on **Clipboard** there if you want it; it is not shown at first.
 4. Rest the cursor on the small tab at the top middle of your screen. Pebble opens, and closes again when you move away. Clicking the tab or pressing **Alt+Shift+K** opens it too.
@@ -78,7 +78,7 @@ To remove it, type `sudo apt remove pebble-island`.
 
 ## What stays on your PC
 
-Your clipboard, notifications and voice recordings stay on your PC. There is no account and there are no ads. These parts use the internet: weather, song words, exchange rates, translation, a calendar you connect, the use limits of your coding agents, and downloading the voice typing files.
+Your clipboard, notifications and voice recordings stay on your PC. There is no account and there are no ads. These parts use the internet: weather, song words, exchange rates, translation, a calendar you connect, the use limits of your coding agents, a daily check for a newer version, and downloading the voice typing files.
 
 ## This is a test version
 

@@ -2,7 +2,7 @@
 
 **Publisher:** Kryto  
 **Contact:** https://github.com/kryto412/Pebble/issues (everyone can read it, so do not write private details there)  
-**Valid from:** 26 December 2026
+**Valid from:** the release of Pebble 0.3.0
 
 Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on this page it is called Pebble.
 
@@ -22,7 +22,7 @@ Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on t
 | **Microphone** | While you dictate. | The recording is a temporary file on your PC and is deleted after it became text. The last 20 texts stay in memory until Pebble closes. |
 | **Audio files** you choose to turn into text | When you choose one. | The same as for dictation; your own file is not changed. |
 | **Location** | Only after you switch on "Use my location". Windows can refuse it. | Not saved as a position. The last forecast is saved. |
-| **Screen** | When you take a screenshot, read text, pick a color or record. | Pictures and videos where you choose to save them. The list of recent ones is in memory only. |
+| **Screen** | When you take a screenshot, read text, add homework from the screen, have text read aloud, pick a color or record. | Pictures and videos where you choose to save them. The list of recent ones is in memory only. Text for homework and for reading aloud is read on your PC; reading aloud uses only voices installed on it. |
 | **Music and video that is playing:** title, artist, album, cover | While Media is on (on from the start). | Lyrics that were found, in Pebble's folder. |
 | **Songs and pictures** in a folder or file you choose, for the player, widgets and wallpaper | After you choose them. | Where they are, in the settings. The files are not copied or changed. |
 | **Your Windows wallpaper** | For the colours of the "wallpaper" theme and previews. | At most one copy of the picture on your PC. |
@@ -32,6 +32,7 @@ Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on t
 | **Installed apps and games, file names in your own folders, and browser bookmarks** | For the search window. | Not saved and not sent. Pinned apps are saved in the settings. |
 | **Mouse clicks and the Esc, Tab, Alt and Windows keys** | Only while the search window is open, so that it can close when you go elsewhere. | Not saved and not sent. |
 | **Open windows:** program names and positions | For the quick wheel, window layouts and profiles. | Layouts you save: program names and positions, without window titles. |
+| **The window in front:** program name and, for browsers, its title | Only while a focus round runs and the distraction guard is on, to compare them with the apps and words you listed. | Not saved, not written to the log and not sent. Your list of apps and words is in the settings. |
 | **Coding tools** (Claude Code, Codex, Gemini): status, folder name, conversation name and what a tool asks permission for | Only after you connect one. The use limits of Codex are read from its own files whenever Pebble shows them, also without connecting. While the Agents page is open, Pebble also asks Claude Code (only after you connect it) and Google Antigravity (if it is installed) how much of your use limits is gone. | A random key for the connection. Status and use limits stay in memory. Pebble adds its entries to that tool's settings file and takes them out when you disconnect. |
 | **Battery, sound, network and Bluetooth devices** | For the status displays. | Not saved and not sent. |
 
@@ -46,7 +47,8 @@ These services receive your IP address, as with every connection, and what is li
 | **lrclib.net** (lyrics) | When a new song plays while Media is on, unless its lyrics are already saved. Never while "Look up lyrics online" is off. | Title, artist, album and length of the song. |
 | **open-meteo.com** (weather, rain warning) | After you choose a city or switch on your location. The rain warning asks about every 30 minutes. | The city name you typed, or your position rounded to about 1 km. |
 | **cbu.uz**, Central Bank of Uzbekistan (exchange rates) | When you use currency conversion or a currency widget, at most once a day after it worked. | Nothing about you or the amounts. |
-| **huggingface.co** (speech models) | When you download a model for voice typing. | Nothing but the request for the file. Your voice is not sent. |
+| **api.github.com** (newer version of Pebble) | Once a day, unless "Check for updates" in Studio, About is off. Nothing is downloaded or installed. | Nothing about you; the request names the app "Pebble". |
+| **huggingface.co** and **github.com** (speech models and the program that runs them) | When you download a model for voice typing. | Nothing but the request for the file. Your voice is not sent. |
 | **Your calendar's provider**, for example Google, Outlook or iCloud | After you connect a calendar link; read again about every 30 minutes while it is needed. | The private link you gave. |
 | **The address of a download** you enter in Tools | When you start it. | The request for that file. |
 
