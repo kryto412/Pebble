@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.4 MB · test version<br><a href="#linux"><b>Early version for Linux</b></a> · Ubuntu 24.04, Mint 22, Debian 13 or newer</p>
 
-<p align="center"><a href="https://github.com/kryto412/Pebble/blob/main/pictures/demo.mp4"><img src="pictures/demo.webp" width="800" alt="A 15-second demo: a game opens during a study round and Pebble minimizes it, one shortcut starts Study mode, and a spoken Uzbek sentence appears as text"></a><br><sub>Click it for the version with sound. This is an animation: Pebble's panels are its real screens, the desktop around them is drawn, and the voice is AI-made.</sub></p>
+<p align="center"><img src="pictures/demo.webp" width="800" alt="A 15-second demo: a game opens during a study round and Pebble minimizes it, one shortcut starts Study mode, and a spoken Uzbek sentence appears as text"><br><sub><a href="https://github.com/kryto412/Pebble/raw/main/pictures/demo.mp4">Download it with sound</a> (2.8 MB). This is an animation: Pebble's panels are its real screens, the desktop around them is drawn, and the voice is AI-made.</sub></p>
 
 <p align="center"><img src="pictures/home.png" width="640" alt="Pebble open at the top of the screen: a night sky with a full moon, a large clock, the next lesson, volume, music and quick switches"></p>
 
