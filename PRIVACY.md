@@ -2,7 +2,7 @@
 
 **Publisher:** Kryto  
 **Contact:** https://github.com/kryto412/Pebble/issues (everyone can read it, so do not write private details there)  
-**Valid from:** the release of Pebble 0.3.0
+**Valid from:** the release of Pebble 0.3.2
 
 Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on this page it is called Pebble. This page is for both versions, the one from the Microsoft Store and the one from outside it. Where they differ, it says so.
 
@@ -35,6 +35,8 @@ Pebble Desktop is the Microsoft Store version of Pebble. Inside the app and on t
 | **Mouse clicks and the Esc, Tab, Alt and Windows keys** | Only while the search window is open, so that it can close when you go elsewhere. | Not saved and not sent. |
 | **Open windows:** program names and positions | For the quick wheel, window layouts and profiles. | Layouts you save: program names and positions, without window titles. |
 | **The window in front:** program name and, for browsers, its title | Only while a focus round runs and the distraction guard is on, to compare them with the apps and words you listed. | Not saved, not written to the log and not sent. Your list of apps and words is in the settings. |
+| **Screen time:** the program in front, and whether the mouse or keyboard was used lately | Only after you switch on "Count screen time". Eye breaks, when you switch them on, use only the time and whether you are at the PC. | Program names and how long each was in front, by day, for two weeks, in Pebble's folder. No window titles or sites. Not sent. You can delete it in Studio, under Screen time. |
+| **Windows' own list of games** | Only while the Gaming pack and "Show the island over games" are on and something fills the screen, to tell a game from a video. | Not saved and not sent. |
 | **Coding tools** (Claude Code, Codex, Gemini): status, folder name, conversation name and what a tool asks permission for | Only after you connect one. The use limits of Codex are read from its own files whenever Pebble shows them, also without connecting. While the Agents page is open, Pebble also starts Claude Code and Google Antigravity, if they are installed, to ask how much of your use limits is gone. The Store version asks Claude Code only after you connect Claude, and Antigravity only after you connect Gemini. The version from outside the Store asks Claude Code after you connect any coding tool, and Antigravity also without connecting. For a notification from Claude's app, Pebble looks in that app's files on your PC to find the conversation it belongs to. | A random key for the connection. Status and use limits stay in memory. Pebble adds its entries to that tool's settings file and takes them out when you disconnect. |
 | **Battery, sound, network and Bluetooth devices** | For the status displays. | Not saved and not sent. |
 
