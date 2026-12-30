@@ -4,7 +4,7 @@
 
 <p align="center">A small tab at the top of your Windows screen. Point at it and it opens into your music, clipboard, apps, study plan and more.</p>
 
-<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.4 MB · test version<br><a href="#linux"><b>Early version for Linux</b></a> · Ubuntu 24.04, Mint 22, Debian 13 or newer</p>
+<p align="center"><a href="https://github.com/kryto412/Pebble/releases"><b>Download for Windows 11</b></a> · free · 5.5 MB · test version<br><a href="#linux"><b>Early version for Linux</b></a> · Ubuntu 24.04, Mint 22, Debian 13 or newer</p>
 
 <p align="center"><img src="pictures/demo.webp" width="800" alt="A 15-second demo: a game opens during a study round and Pebble minimizes it, one shortcut starts Study mode, and a spoken Uzbek sentence appears as text"><br><sub><a href="https://github.com/kryto412/Pebble/raw/main/pictures/demo.mp4">Download it with sound</a> (2.8 MB). This is an animation: Pebble's panels are its real screens, the desktop around them is drawn, and the voice is AI-made.</sub></p>
 
@@ -38,6 +38,10 @@ If your taskbar is missing after you ended Pebble in Task Manager with the dock 
 
 <img src="pictures/study.png" width="560" alt="The Study page: 12 days until a physics exam">
 
+**Modes.** Work, Study, Gaming, Movie, Call, Presenting, Night, or your own. One click changes the look, Home, pop-ups and Windows, and a mode can also mute the microphone, open your apps or start at a set time. (Windows only.)
+
+**Screen time and breaks.** See which apps took your day, get a reminder to rest your eyes, and let a sleep timer pause your music at night. Screen time is off until you turn it on, and it stays on your PC. (Windows only.)
+
 **Coding agents.** If you use Claude Code, Pebble shows what it is doing and lets you allow or deny its requests. On Windows it also shows how much of your 5-hour and weekly limits is used, for Claude Code, Codex and Antigravity.
 
 <img src="pictures/agents.png" width="560" alt="A request from Claude Code with large Deny and Allow buttons">
@@ -52,7 +56,7 @@ Pebble Studio holds every setting. Choose from ten themes, including one that ta
 
 ## Install
 
-1. Download `Pebble_0.3.0_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
+1. Download `Pebble_0.3.2_x64-setup.exe` from [Releases](https://github.com/kryto412/Pebble/releases).
 2. Windows will probably say **"Windows protected your PC"**. Pebble is new and is not signed with a paid certificate yet, so Windows does not know it. If you trust it, choose **More info**, then **Run anyway**.
 3. Open Pebble from the Start menu. The first time, a short setup lets you choose a theme and your tabs. Turn on **Clipboard** there if you want it; it is not shown at first.
 4. Rest the cursor on the small tab at the top middle of your screen. Pebble opens, and closes again when you move away. Clicking the tab or pressing **Alt+Shift+K** opens it too.
